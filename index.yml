@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=https://vscodeedu.com/assets/schema/course-v2.schema.json
+id: course1
+title: Curso de Python VSCode for education
+level: beginner
+description: Ejercicios del curso de python
+cardImageUrl: https://vscodeedu.com/assets/course-cards/card6.png
+contacts:
+  - displayName: rodrigo_qg
+    pictureUrl: https://avatars.githubusercontent.com/u/168236881?v=4
+    homePageUrl: https://github.com/qgrodrigo
+units:
+  - id: unit1
+    title: Unit 1
+    lessons:
+      - id: lesson1
+        title: Lesson 1
+        lessonParts:
+          - id: lessonpart1
+            title: Page 1
